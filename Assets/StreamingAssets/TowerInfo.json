@@ -1,0 +1,14 @@
+[
+{"id":1,"name":"加农炮1","money":100,"atk":5,"atkRange":10,"offsetTime":1,"nextLev":2,"imgRes":"TowerImg/Tower1_1","res":"Tower/Tower1_1","atkType":1,"eff":"Eff/Tow1"},
+{"id":2,"name":"加农炮2","money":200,"atk":10,"atkRange":10,"offsetTime":1,"nextLev":3,"imgRes":"TowerImg/Tower1_2","res":"Tower/Tower1_2","atkType":1,"eff":"Eff/Tow1"},
+{"id":3,"name":"加农炮3","money":300,"atk":20,"atkRange":10,"offsetTime":1,"nextLev":0,"imgRes":"TowerImg/Tower1_3","res":"Tower/Tower1_3","atkType":1,"eff":"Eff/Tow1"},
+{"id":4,"name":"重炮1","money":100,"atk":5,"atkRange":10,"offsetTime":1,"nextLev":5,"imgRes":"TowerImg/Tower2_1","res":"Tower/Tower2_1","atkType":1,"eff":"Eff/Fire1"},
+{"id":5,"name":"重炮2","money":200,"atk":10,"atkRange":10,"offsetTime":1,"nextLev":6,"imgRes":"TowerImg/Tower2_2","res":"Tower/Tower2_2","atkType":1,"eff":"Eff/Fire1"},
+{"id":6,"name":"重炮3","money":300,"atk":20,"atkRange":10,"offsetTime":1,"nextLev":0,"imgRes":"TowerImg/Tower2_3","res":"Tower/Tower2_3","atkType":1,"eff":"Eff/Fire1"},
+{"id":7,"name":"魔法炮1","money":100,"atk":5,"atkRange":5,"offsetTime":0.5,"nextLev":8,"imgRes":"TowerImg/Tower3_1","res":"Tower/Tower3_1","atkType":2,"eff":"Eff/Tow2"},
+{"id":8,"name":"魔法炮2","money":200,"atk":10,"atkRange":5,"offsetTime":0.5,"nextLev":9,"imgRes":"TowerImg/Tower3_2","res":"Tower/Tower3_2","atkType":2,"eff":"Eff/Tow2"},
+{"id":9,"name":"魔法炮3","money":300,"atk":20,"atkRange":5,"offsetTime":0.5,"nextLev":0,"imgRes":"TowerImg/Tower3_3","res":"Tower/Tower3_3","atkType":2,"eff":"Eff/Tow2"},
+{"id":10,"name":"弓弩1","money":100,"atk":5,"atkRange":3,"offsetTime":2,"nextLev":11,"imgRes":"TowerImg/Tower4_1","res":"Tower/Tower4_1","atkType":1,"eff":"Eff/Fire1"},
+{"id":11,"name":"弓弩2","money":200,"atk":10,"atkRange":3,"offsetTime":2,"nextLev":12,"imgRes":"TowerImg/Tower4_2","res":"Tower/Tower4_2","atkType":1,"eff":"Eff/Fire1"},
+{"id":12,"name":"弓弩3","money":300,"atk":20,"atkRange":3,"offsetTime":2,"nextLev":0,"imgRes":"TowerImg/Tower4_3","res":"Tower/Tower4_3","atkType":1,"eff":"Eff/Fire1"}
+]

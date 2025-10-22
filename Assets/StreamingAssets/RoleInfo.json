@@ -1,0 +1,8 @@
+[
+{"id":1,"res":"Role/1","atk":10,"lockMoney":0,"type":0,"hitEff":"Eff/1","tips":"小刀战士"},
+{"id":2,"res":"Role/2","atk":3,"lockMoney":200,"type":1,"hitEff":"Eff/Fire1","tips":"老兵"},
+{"id":3,"res":"Role/4","atk":5,"lockMoney":500,"type":3,"hitEff":"Eff/1","tips":"突击步枪手"},
+{"id":4,"res":"Role/5","atk":10,"lockMoney":1000,"type":3,"hitEff":"Eff/1","tips":"防卫战士"},
+{"id":5,"res":"Role/6","atk":15,"lockMoney":2000,"type":3,"hitEff":"Eff/1","tips":"终极守护者"},
+{"id":6,"res":"Role/3","atk":4,"lockMoney":4000,"type":2,"hitEff":"Eff/1","tips":"焚烧毁灭者"}
+]

@@ -1,0 +1,8 @@
+[
+{"id":1,"imgRes":"Img/GameScene1","name":"1. 边陲小镇\n出怪点: 3    炮塔点: 2","tips":"尸潮兵临城下，守住这座最后的边陲小镇，为幸存者争取时间！",
+	"sceneName":"GameScene1","money":200,"towerHp":100},
+{"id":2,"imgRes":"Img/GameScene2","name":"2. 守卫重地\n出怪点: 4    炮塔点: 3","tips":"大量丧尸正冲击这座军事要塞，立刻进入阵地，准备迎接恶战！",
+	"sceneName":"GameScene2","money":200,"towerHp":100},
+{"id":3,"imgRes":"Img/GameScene3","name":"3. 最后防线\n出怪点: 6    炮塔点: 4","tips":"尸潮的兵锋已至终点，这里就是一切的结局。准备迎接最终一战！",
+	"sceneName":"GameScene3","money":200,"towerHp":100}
+]
