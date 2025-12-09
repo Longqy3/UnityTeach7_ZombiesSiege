@@ -13,8 +13,14 @@ public class UIManager
     //  获得唯一的Canvas位置,用于设置面板父对象
     private Transform canvasTrans;
 
+    //  
+    private string[] searchPaths = new string[]
+    {
+        "UI/",
+        "UI/Version2/"
+    };
 
-
+    GameObject prefab;
 
     private UIManager()
     {
@@ -35,15 +41,32 @@ public class UIManager
             return panelDic[panelName] as T;
         }
 
-        //  实例化,获取面板脚本
-        GameObject panelObj = GameObject.Instantiate(Resources.Load<GameObject>("UI/" + panelName));
-        panelObj.transform.SetParent(canvasTrans, false);
-        T panel = panelObj.GetComponent<T>();
-        //  存入字典,显示面板
-        panelDic.Add(panelName, panel);
-        //Debug.Log("这是:" + panelName);
-        panel.ShowMe(callback);
-        return panel;
+        foreach(var s in searchPaths)
+        {
+            prefab = Resources.Load<GameObject>(s + panelName);
+            if(prefab != null)
+            {
+                break;
+            }
+        }
+
+        if(prefab != null)
+        {
+            //  实例化,获取面板脚本
+            GameObject panelObj = GameObject.Instantiate(prefab);
+            panelObj.transform.SetParent(canvasTrans, false);
+            T panel = panelObj.GetComponent<T>();
+            //  存入字典,显示面板
+            panelDic.Add(panelName, panel);
+            //Debug.Log("这是:" + panelName);
+            panel.ShowMe(callback);
+            return panel;
+        }
+        else
+        {
+            Debug.Log("没找到面板:" + panelName);
+            return null;
+        }
     }
 
     //  隐藏面板

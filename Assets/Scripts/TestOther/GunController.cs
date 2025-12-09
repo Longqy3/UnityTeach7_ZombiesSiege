@@ -112,6 +112,8 @@ public class GunController : MonoBehaviour
                         //  如果射线没有击中任何东西，目标点就是射线的最大射程处
                         targetPoint = logicRay.origin + logicRay.direction * maxDistance;
                     }
+
+                    //  击中逻辑, 但还是有点歪
                     if (hitInfo.collider != null)
                     {
                         MonsterObject monster = hitInfo.collider.gameObject.GetComponent<MonsterObject>();

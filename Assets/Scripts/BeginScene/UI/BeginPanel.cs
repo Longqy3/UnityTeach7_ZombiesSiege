@@ -38,7 +38,7 @@ public class BeginPanel : BasePanel
         //  关于面板
         btnAbout.onClick.AddListener(() =>
         {
-
+            UIManager.Instance.ShowPanel<AboutPanel>();
         });
 
         //  退出

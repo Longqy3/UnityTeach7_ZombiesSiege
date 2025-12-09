@@ -132,11 +132,6 @@ public class MonsterObject : MonoBehaviour
         {
             Dead();
         }
-        //  这里可能可以删
-        else
-        {
-            //  播放音效
-        }
     }
 
     //  初始化

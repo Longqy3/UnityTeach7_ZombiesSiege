@@ -53,6 +53,7 @@ public class GameLevelMgr
     }
 
 
+    //  两种查找方式都是每次遍历所有怪物的, 当怪物多的时候性能会很差, 得优化一下
     /// <summary>
     /// 炮塔寻找 多个 满足距离的怪物
     /// </summary>
@@ -121,7 +122,7 @@ public class GameLevelMgr
     }
 
     //  切换场景时动态创建玩家
-    //  更新初试信息:保护区血量, 镜头控制, 角色信息
+    //  更新初始信息:保护区血量, 镜头控制, 角色信息
     public void InitInfo(SceneInfo info)
     {
         //  显示游戏界面UI
@@ -133,29 +134,19 @@ public class GameLevelMgr
         //  实例化玩家预设体并初始化
         GameObject heroObj = GameObject.Instantiate(Resources.Load<GameObject>(roleinfo.res), 
                                                     heroPos.position, heroPos.rotation);
-        //  摄像机设置
-        //Camera.main.GetComponent<CameraMove>().SetTarget(heroObj.transform);
-        //Camera.main.GetComponent<CameraMove>().SetPlayer(player);
 
         //  初始化玩家信息
         //  PlayerObject里的money是游戏内建造炮塔的钱,不是购买角色的钱,别混淆了
         player = heroObj.GetComponent<PlayerObject>();
         player.InitPlayerInfo(roleinfo.atk, info.money, roleinfo.type);
 
+        //  初始化摄像机
         Camera.main.GetComponent<CameraMove>().SetTarget(heroObj.transform);
         Camera.main.GetComponent<CameraMove>().SetPlayer(player);
 
         //  初始化保护区血量
         MainTowerObject.Instance.UpdateHp(info.towerHp, info.towerHp);
     }
-
-
-
-    //  对场上的怪物计数
-    //public void ChangeMonsterNum(int num)
-    //{
-    //    nowMonsterNum += num;
-    //}
 
     //  更新当前波数
     //  感觉直接-1就行了,不需要参数

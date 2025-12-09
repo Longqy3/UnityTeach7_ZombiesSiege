@@ -74,7 +74,7 @@ public class JsonMgr
                 break;
         }
 
-        //Debug.Log("LoadJsonData : " + path);
+        Debug.Log("LoadJsonData : " + path);
         //把对象返回出去
         return data;
     }

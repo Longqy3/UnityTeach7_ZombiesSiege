@@ -12,21 +12,10 @@ public class TowerPoint : MonoBehaviour
     public List<int> chooseIDs;
 
 
-
-#region Lifecycle Methods/Event Functions
-    void Start()
-    {
-        
-    }
-
-    void Update()
-    {
-        
-    }
-    #endregion
-
     //-------------------------Other Methods-------------------------
 
+
+    //  造塔逻辑
     public void CreateTower(int id)
     {
         TowerInfo info = GameDataMgr.Instance.towerInfoList[id - 1];
@@ -61,6 +50,8 @@ public class TowerPoint : MonoBehaviour
             UIManager.Instance.GetPanel<GamePanel>().UpdateSelTower(null);
         }
     }
+
+    //  碰撞方法
     private void OnTriggerEnter(Collider other)
     {
         //  如果进化到最高级了就不显示图标,但感觉将图标替换成最高级会好一点

@@ -55,6 +55,7 @@ public class ChooseScenePanel : BasePanel
             //  这里要用异步加载,加载完之后才能初始化游戏场景
             //  游戏场景没加载完就初始化会出现对象找不到的情况
             AsyncOperation ao = SceneManager.LoadSceneAsync(nowSceneInfo.sceneName);
+            Debug.Log(nowSceneInfo.name);
             //  这个参数不重要的,相当于异步加载完这个对象后才调用该事件
             ao.completed += (obj) =>
             {

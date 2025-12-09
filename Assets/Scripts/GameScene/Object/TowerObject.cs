@@ -21,41 +21,35 @@ public class TowerObject : MonoBehaviour
     //  计时,判断攻击间隔时间
     private float nowTime;
     //  记录怪物位置
-    private Vector3 monsterPos;
+    //private Vector3 monsterPos;
 
     #region Lifecycle Methods/Event Functions
-    private void Start()
-    {
-        //InitInfo(GameDataMgr.Instance.towerInfoList[0]);
-    }
 
     void Update()
     {
         //  单体攻击
         if (info.atkType == 1)
         {
-            //  炮塔没有目标,或目标死亡,或目标超过攻击范围时就转换目标
-            if (targetObj == null || 
-                targetObj.isDead || 
-                Vector3.Distance(transform.position, targetObj.transform.position) > info.atkRange)
+            //  炮塔没有目标,或目标死亡,或目标超过攻击范围时就寻找目标
+            if (targetObj == null || targetObj.isDead ||  Vector3.Distance(transform.position, targetObj.transform.position) > info.atkRange)
             {
                 targetObj = GameLevelMgr.Instance.FindMonster(transform.position, info.atkRange);
             }
+
             //  如果没找到目标就不攻击
             if (targetObj == null)
                 return;
 
-
             //  获取目标怪物的位置,改y轴是为了炮塔头的y轴角度不因目标改变
-            monsterPos = targetObj.transform.position;
-            monsterPos.y = head.position.y;
+            //monsterPos = targetObj.transform.position;
+            //monsterPos.y = head.position.y;
+
             //  炮塔转向
-            head.rotation = Quaternion.Slerp(head.rotation, Quaternion.LookRotation(monsterPos - head.position), roundSpeed * Time.deltaTime);
+            head.rotation = Quaternion.Slerp(head.rotation, Quaternion.LookRotation(targetObj.transform.position - head.position), roundSpeed * Time.deltaTime);
 
             //Debug.Log(Vector3.Angle(head.forward, monsterPos - head.position));
             //  当夹角满足条件,且满足攻击间隔时间才攻击
-            if (Vector3.Angle(head.forward, monsterPos - head.position) < 5 &&
-                Time.time - nowTime >= info.offsetTime)
+            if (Vector3.Angle(head.forward, targetObj.transform.position - head.position) < 5 && Time.time - nowTime >= info.offsetTime)
             {
                 //  让目标受伤
                 targetObj.Wound(info.atk);
